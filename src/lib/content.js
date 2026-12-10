@@ -452,3 +452,156 @@ export const faq = {
     },
   ],
 };
+
+export const blog = {
+  eyebrow: "Our Blogs",
+  title: ["Recently Posted ", "Blog"],
+  body: "This section addresses frequently asked questions to help you better understand our services, times, and how we deliver consistent, high-quality results.",
+  cta: { label: "View Our All Blog Post", href: "#blog" },
+  readMore: "Read More",
+  items: [
+    {
+      id: "what-is-smm-panel",
+      date: "Sunday, 08 Mar 2026",
+      category: "Smm Panel",
+      visual: "brain",
+      title: "What is SMM Panel? Why SMM Panels are important in 2024?",
+      excerpt:
+        "In today's digital age, Social Media Marketing (SMM) is a fundamental part of any marketing strategy. A Social Media Marketing panel (SMM Panel) is a...",
+    },
+    {
+      id: "tiktok-thailand",
+      date: "Sunday, 08 Mar 2026",
+      category: "Marketing",
+      visual: "cubes",
+      title: "Buy the Best and Cheapest TikTok SMM Panel Service in Thailand from",
+      excerpt:
+        "Welcome to the most complete guide on TikTok SMM Panels! If you want to improve your TikTok presence, gain more followers, likes, views, and comments...",
+    },
+    {
+      id: "facebook-bangladesh",
+      date: "Sunday, 08 Mar 2026",
+      category: "Smm Panel",
+      visual: "eth",
+      title: "Complete Guideline to Buy the Best and Cheapest Facebook SMM Panel Service in Bangladesh",
+      excerpt:
+        "Are you struggling to make your Facebook posts viral? A Facebook SMM panel might be your secret weapon! Here is the most complete guidance about the F...",
+    },
+  ],
+};
+
+export const gateways = [
+  {
+    id: "paystation",
+    prefix: "Verified by",
+    prefixTone: "#e5e5e5",
+    name: "Pay station",
+    nameTone: "#8b5cf6",
+    methods: [
+      "visa",
+      "mastercard",
+      "amex",
+      "unionpay",
+      "bkash",
+      "nagad",
+      "upay",
+      "beng",
+      "ok",
+      "tap",
+      "islamicwallet",
+      "cellfin",
+      "mtb",
+      "citytouch",
+      "dmoney",
+      "mcash",
+    ],
+  },
+  {
+    id: "eps",
+    prefix: "Pay With",
+    prefixTone: "#22c55e",
+    name: "EPS",
+    nameTone: "#e11d48",
+    methods: [
+      "visa",
+      "mastercard",
+      "amex",
+      "nexus",
+      "unionpay",
+      "citytouch",
+      "ok",
+      "bank",
+      "tap",
+      "meghnapay",
+      "nagad",
+      "mcash",
+      "beng",
+      "cellfin",
+    ],
+  },
+];
+
+export const footer = {
+  blurb:
+    "We are the World's best and cheapest wholesale SMM Panel services provider. All of our panels are cost-effective and genuine, with no bots or fake content.",
+  socialLabel: "Follow Us On Social Media",
+  socials: ["facebook", "instagram", "linkedin", "x", "telegram", "tiktok"],
+  columns: [
+    {
+      id: "address",
+      title: "Address",
+      body: "Daffodil Smart City, Birulia, Savar, Dhaka-1216, Bangladesh",
+      emailLabel: "Email",
+      email: "info@dummy.com",
+    },
+    {
+      id: "quick-links",
+      title: "Quick Links",
+      links: [
+        { label: "Home", href: "#home" },
+        { label: "Services", href: "#services" },
+        { label: "Sign Up", href: "#sign-up" },
+      ],
+    },
+    {
+      id: "help",
+      title: "Help",
+      links: [
+        { label: "API", href: "#api" },
+        { label: "Payment Method", href: "#payments" },
+        { label: "Blog", href: "#blog" },
+        { label: "Tutorial Video", href: "#tutorial" },
+      ],
+    },
+    {
+      id: "our-services",
+      title: "Our Services",
+      links: [
+        { label: "Facebook SMM Panel", href: "#services" },
+        { label: "Youtube SMM Channel", href: "#services" },
+        { label: "TikTok SMM Channel", href: "#services" },
+        { label: "X(Twitter) SMM Channel", href: "#services" },
+        { label: "Telegram SMM Channel", href: "#services" },
+        { label: "Spotify SMM Channel", href: "#services" },
+      ],
+    },
+    {
+      id: "service-area",
+      title: "Service Area",
+      links: [
+        { label: "SMM Panel BD", href: "#countries" },
+        { label: "SMM Panel UK", href: "#countries" },
+        { label: "SMM Panel India", href: "#countries" },
+        { label: "SMM Panel Indonesia", href: "#countries" },
+        { label: "SMM Panel Thailand", href: "#countries" },
+        { label: "SMM Panel Pakistan", href: "#countries" },
+      ],
+    },
+  ],
+  copyright: "© Copyright 2026 Inforisen | Owned and Operated by IT-ORM | Trade License (TRAD/CHTG/001212/2025)",
+  legal: [
+    { label: "Privacy Policy", href: "#privacy" },
+    { label: "Terms & Conditions", href: "#terms" },
+  ],
+  wordmark: "Inforisen",
+};

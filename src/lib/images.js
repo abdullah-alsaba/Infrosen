@@ -65,3 +65,19 @@ export const faqBackdrop = asset(
   "Dark moody cinematic illustration of a masked hero in a black tactical suit standing with arms crossed, deep teal and crimson rim lighting, floating particles, near-black background, wide composition, high detail",
   "landscape_16_9",
 );
+
+/** Blog card artwork, keyed by the id used in `blog.items`. */
+export const blogVisuals = {
+  brain: asset(
+    "3D render of a glossy purple human brain floating on a soft violet and lilac gradient background, minimal studio lighting, pastel colour grade, high detail",
+    "landscape_4_3",
+  ),
+  cubes: asset(
+    "3D render of three glossy pastel pink and mauve geometric cubes arranged in a row on a soft lavender gradient background, minimal studio lighting, high detail",
+    "landscape_4_3",
+  ),
+  eth: asset(
+    "3D render of a glossy iridescent Ethereum crystal logo floating above a dark purple and blue gradient horizon, neon glow, minimal studio lighting, high detail",
+    "landscape_4_3",
+  ),
+};

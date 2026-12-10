@@ -1,21 +1,9 @@
-import { FaCcAmex, FaCcMastercard, FaCcVisa } from "react-icons/fa6";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
+import { PaymentLogo } from "@/components/ui/PaymentLogo";
 import { Reveal } from "@/components/ui/Reveal";
 import { payments } from "@/lib/content";
-
-const ICONS = {
-  amex: FaCcAmex,
-  mastercard: FaCcMastercard,
-  visa: FaCcVisa,
-};
-
-const ICON_COLORS = {
-  amex: "#006FCF",
-  mastercard: "#EB001B",
-  visa: "#1434CB",
-};
 
 /* Badges are placed on an ellipse; the centre badge sits on the inner ring. */
 const CENTER_ID = "unionpay";
@@ -41,25 +29,15 @@ function positionFor(id) {
 }
 
 function MethodBadge({ method }) {
-  const Icon = ICONS[method.id];
-
   return (
     <span className="grid size-12 place-items-center rounded-full bg-white shadow-[0_12px_30px_rgb(0_0_0/0.5)] ring-1 ring-black/5 sm:size-16 lg:size-20">
-      {Icon ? (
-        <Icon
-          aria-hidden="true"
-          style={{ color: ICON_COLORS[method.id] }}
-          className="size-7 sm:size-9 lg:size-11"
-        />
-      ) : (
-        <span
-          aria-hidden="true"
-          style={{ color: method.tone }}
-          className="text-[0.55rem] font-extrabold leading-none sm:text-xs lg:text-sm"
-        >
-          {method.label}
-        </span>
-      )}
+      <PaymentLogo
+        id={method.id}
+        label={method.label}
+        tone={method.tone}
+        iconClassName="size-7 sm:size-9 lg:size-11"
+        textClassName="px-1 text-center text-[0.55rem] sm:text-xs lg:text-sm"
+      />
     </span>
   );
 }
