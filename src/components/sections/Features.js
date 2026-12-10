@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import { ChevronLeft, ChevronRight, ScrollText, Timer } from "lucide-react";
+import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Reveal } from "@/components/ui/Reveal";
@@ -93,6 +94,14 @@ export function Features() {
           >
             <ChevronRight className="size-5" aria-hidden="true" />
           </button>
+        </div>
+
+        <div className="mt-12 flex justify-center">
+          <Reveal>
+            <Button href={features.cta.href} arrow size="xl">
+              {features.cta.label}
+            </Button>
+          </Reveal>
         </div>
       </Container>
     </section>

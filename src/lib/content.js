@@ -183,6 +183,7 @@ export const features = {
   eyebrow: "Key Features",
   title: ["Key Features of ", "Our SMM Panel"],
   body: "From API integration to drip-feed control, every feature in our SMM panel is built to give resellers, creators, and agencies full control over how their orders run.",
+  cta: { label: "Get Started", href: "#sign-up" },
   items: [
     {
       id: "api-integration",
@@ -221,5 +222,107 @@ export const payments = {
     { id: "upay", label: "Upay", kind: "text", tone: "#0f5fb0" },
     { id: "rocket", label: "Rocket", kind: "text", tone: "#8c3494" },
     { id: "tap", label: "Tap", kind: "text", tone: "#0f9d58" },
+  ],
+};
+
+export const affiliate = {
+  eyebrow: "Affiliate & Child Panel",
+  title: ["Want To Earn Money With ", "Affiliate & Child Panel In Bangladesh?"],
+  body: "If you're interested in partnering with us and starting to earn through our Affiliate or Child Panel program, this is the perfect opportunity for you. We provide high profit margins, a private child panel setup, and a super easy earning system — even if you have no technical skills.",
+  note: "Contact Us Now & Start Earning Instantly (Limited Offer).",
+  cta: { label: "Sign Up for Free", href: "#sign-up", icon: "lock" },
+};
+
+export const whyChooseUs = {
+  eyebrow: "Why Choose Us",
+  title: "Why Users Choose Us?",
+  cards: [
+    { id: "google", platform: "google", name: "Google", rating: 5 },
+    { id: "trustpilot", platform: "trustpilot", name: "Trustpilot", rating: 5 },
+    { id: "facebook", platform: "facebook", name: "Facebook", rating: 5 },
+  ],
+};
+
+export const benefit = {
+  eyebrow: "Who can benefit",
+  title: ["", "Who Can Benefit", " From Our SMM Services?"],
+  body: "From solo creators to large agencies, our panel serves anyone who needs faster, more reliable social media growth at a price that makes sense for their budget.",
+  cta: { label: "Don't Wait", href: "#sign-up" },
+  items: [
+    {
+      id: "agencies",
+      title: "Digital Marketing Agencies",
+      body: "Running campaigns for multiple clients means bulk orders across different platforms every day. One unreliable SMM panel provider delays everything, and your clients notice. Our panel provides agencies with full API integration, mass ordering, and wholesale pricing, so every client order is processed from a single dashboard without manual entry: more volume, less friction, better margins.",
+    },
+    {
+      id: "ecommerce",
+      title: "E-commerce & Local Businesses",
+      body: "E-commerce and local businesses use our panel to lift product views, shop follows, and listing engagement. Keep every storefront and social page active without hiring an agency or waiting on ad approvals.",
+    },
+    {
+      id: "creators",
+      title: "Influencers & Content Creators",
+      body: "Creators use our panel to stay consistent between uploads, grow followers, and keep engagement healthy. Fast start times mean a new post never sits quiet for long.",
+    },
+    {
+      id: "musicians",
+      title: "Musicians & Artists",
+      body: "Musicians and artists use our panel to push plays, listeners, and followers across Spotify, SoundCloud, and YouTube, so a new release reaches the charts with momentum behind it.",
+    },
+    {
+      id: "startups",
+      title: "Startups & New Brands",
+      body: "New brands use our panel to build credible social proof from day one. Warm up launch posts, grow the follower base, and look established before the first big spend.",
+    },
+    {
+      id: "nonprofits",
+      title: "Non-Profits & Event Organisers",
+      body: "Non-profits and event organisers use our panel to spread a message and fill seats. Grow reach across platforms so fundraisers and campaigns find the audience they need.",
+    },
+  ],
+};
+
+export const advantages = {
+  eyebrow: "The key Power",
+  title: ["Advantages of Using ", "Our Top SMM Panels Services"],
+  body: "Every order you place on our premium SMM panel comes backed by quality delivery, competitive pricing, and support that keeps your campaigns running without interruption.",
+  cta: { label: "Buy Now", href: "#services" },
+  items: [
+    {
+      id: "cost-effective",
+      icon: "coins",
+      title: "Cost-Effective SMM Services (From $0.01)",
+      body: "You do not need a big budget to grow on social media. Every service on our panel starts at just $0.01, with a minimum order of 100 units, so you can test any service without overspending. Regular buyers get exclusive discounts, and bulk orders run at wholesale rates, meaning the more you order, the more you save.",
+    },
+    {
+      id: "payment-systems",
+      icon: "card",
+      title: "10+ methods Payment Systems",
+      body: "Pay your way with Visa, Mastercard, American Express, UnionPay, bKash, Nagad, Rocket, CellFin, MTB, Dmoney, MCash, and more. Whether you are paying from Bangladesh or anywhere internationally, a familiar option is always available. Every deposit is instant and fee-free, verified through Pay Station and EPS gateways.",
+    },
+    {
+      id: "fast-start",
+      icon: "flame",
+      title: "Orders start in 1 minute",
+      body: "Most orders start within 1 minute of placement. Every service page lists its own delivery speed upfront, so you always know what to expect before ordering. No guessing, no waiting around for updates, just place your order and watch it run live from your dashboard.",
+    },
+    {
+      id: "support",
+      icon: "clock",
+      title: "Avg response under 5 minutes (24/7 Support)",
+      body: "Our support team is available around the clock across Telegram and Facebook. Reach us on Telegram, and most responses come back instantly maximum wait time is 5 minutes. Whether you are troubleshooting an order at midnight or managing a campaign over the weekend, someone is always ready. Support is available in English, Bangla, Hindi, and Urdu.",
+    },
+    {
+      id: "refund",
+      icon: "refund",
+      title: "Refund Opportunity",
+      body: "Every order on our panel is covered. If your order fails, delivers partially, or runs into a payment issue, you are eligible for a refund, no exceptions. Submit your request directly from the dashboard or contact our support team, and the amount gets credited to your panel balance within 12 hours. Every service qualifies, no fine print.",
+    },
+    {
+      id: "country",
+      icon: "globe",
+      title: "Country-Specific Services",
+      body: "Not all engagement is equal. Our panel offers country-specific services across 20+ countries, including the USA, UK, India, Brazil, the Arab, and more. So, your followers, likes, and views come from the audience that actually matters to your campaign.",
+    },
   ],
 };
