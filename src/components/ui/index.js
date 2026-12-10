@@ -1,3 +1,4 @@
+export { Accordion } from "@/components/ui/Accordion";
 export { BrandIcon } from "@/components/ui/BrandIcon";
 export { Button } from "@/components/ui/Button";
 export { Card } from "@/components/ui/Card";

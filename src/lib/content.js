@@ -326,3 +326,129 @@ export const advantages = {
     },
   ],
 };
+
+export const testimonials = {
+  eyebrow: "Testimonial",
+  title: ["Client feedback on our ", "Cheap SMM Panel Services"],
+  body: "Nothing speaks louder than the voices of satisfied customers. At Inforisen, we pride ourselves on the positive impacts we've made on our clients.",
+  items: [
+    {
+      id: "zin-min-khant",
+      name: "Zin Min Khant",
+      role: "Business Owner",
+      rating: 5,
+      avatar: "zinMinKhant",
+      quote: "I've been using Inforisen's SMM panel services for a few months now, and the results blow me away. My social media following has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such amazing results!",
+    },
+    {
+      id: "emily",
+      name: "Emily Carter",
+      role: "Social Media Influencer",
+      rating: 5,
+      avatar: "emily",
+      quote: "Orders start within a minute, every single time. I schedule a campaign before a post goes live and the numbers are already moving by the time I check back. It is the only panel I recommend to other creators now.",
+    },
+    {
+      id: "daniel",
+      name: "Daniel Okoye",
+      role: "E-commerce Seller",
+      rating: 5,
+      avatar: "daniel",
+      quote: "Bulk ordering across five client stores used to eat my whole afternoon. With mass order and the API, everything is submitted in one go at wholesale pricing, and my margins have never looked better.",
+    },
+    {
+      id: "ayesha",
+      name: "Ayesha Rahman",
+      role: "Agency Founder",
+      rating: 5,
+      avatar: "ayesha",
+      quote: "Deposits are instant, support replies in minutes, and refunds land in my balance without an argument. Those three things alone make running an agency on Inforisen completely painless.",
+    },
+    {
+      id: "marcus",
+      name: "Marcus Lee",
+      role: "Content Creator",
+      rating: 5,
+      avatar: "marcus",
+      quote: "The drip feed system is what sold me. Delivery is spread so naturally that my growth looks completely organic, and I have never had a single order flagged on any platform.",
+    },
+  ],
+};
+
+export const countries = {
+  eyebrow: "SMM Panel Provider",
+  title: ["Best SMM Panel Provider ", "By Countries"],
+  body: "The best SMM panel provider by country varies based on specific needs and preferences, but several stand out in key regions",
+  note: {
+    lead: "These providers excel in their respective countries by offering tailored solutions, understanding local dynamics, and delivering results that meet the unique needs of businesses and individuals in the ",
+    highlight: "UK, USA, India, and Bangladesh",
+    tail: ".",
+  },
+  flags: ["usa", "india", "bangladesh", "uk"],
+  items: [
+    {
+      id: "usa",
+      title: "Best SMM Panel in the USA",
+      body: "YouTube dominates social media growth in the US market. Inforisen covers subscribers, watch time, views, and live stream services, everything American creators and brands need to grow and monetise faster.",
+    },
+    {
+      id: "india",
+      title: "Best SMM Panel in India",
+      body: "Indian users can deposit instantly using Visa, Mastercard, and all major international payment methods. Inforisen delivers SMM services across Instagram, Facebook, TikTok, and YouTube, tailored for India's fast-growing creator and business market.",
+    },
+    {
+      id: "bangladesh",
+      title: "Best SMM Panel in Bangladesh",
+      body: "bKash, Nagad, Rocket, and Upay all accepted. Bangladeshi resellers, creators, and businesses can instantly fund their accounts and place orders across all major platforms without payment friction.",
+    },
+    {
+      id: "uk",
+      title: "Best SMM Panel in the UK",
+      body: "Facebook remains the dominant platform for UK businesses and brands. Inforisen provides page likes, followers, post reactions, live stream views, and ad engagement built for UK-based sellers and marketers running active Facebook campaigns.",
+    },
+  ],
+};
+
+export const faq = {
+  eyebrow: "Frequently Asked Question",
+  title: ["Most Asked Questions ", "On Our SMM Panel"],
+  body: "See our replies to some of the most asked questions about SMM panels.",
+  cta: { label: "Contact Us", href: "#contact" },
+  items: [
+    {
+      id: "what-is",
+      title: "What is an SMM panel?",
+      body: "An SMM panel is an online platform where you can buy social media services, such as followers, likes, views, comments, and more, for platforms like Instagram, TikTok, YouTube, Facebook, and others. Resellers, agencies, and creators use SMM panels to grow social media presence faster and at a lower cost than traditional marketing.",
+    },
+    {
+      id: "account-safety",
+      title: "Is my account safe? Do you need my password?",
+      body: "We never ask for your password, two-factor codes, or bank details. Every order runs against your public profile link using the platform's own interfaces, so nothing about your login is ever exposed to us. Your account stays entirely in your control at all times.",
+    },
+    {
+      id: "delivery-speed",
+      title: "How fast does delivery start?",
+      body: "Most services start within 1 minute of placement, and the exact start time is listed on every service page before you order. Larger or drip-fed orders spread delivery over a longer window so growth still looks natural.",
+    },
+    {
+      id: "refills",
+      title: "Do you offer refills?",
+      body: "Yes. Services marked with a refill guarantee can be topped up free of charge if the count drops inside the coverage window. Submit a refill request straight from your order history and we handle the rest.",
+    },
+    {
+      id: "refund",
+      title: "Can I get a refund?",
+      body: "If an order fails, delivers partially, or you cannot find a working service for your requirement, you are eligible for a refund. Send the request from the dashboard or contact support, and the amount is credited back to your panel balance within 12 hours.",
+    },
+    {
+      id: "drip-feed",
+      title: "What is drip feed delivery?",
+      body: "Drip feed splits a single order into smaller batches that are delivered gradually over time instead of all at once. It keeps growth looking organic and avoids sudden spikes that could draw attention to your account.",
+    },
+    {
+      id: "minimum-order",
+      title: "What is the minimum order?",
+      body: "Our services start at $0.01 per 1,000 units with a minimum order of 100 units. That means you can test any service on the panel for a few cents before committing to a larger campaign.",
+    },
+  ],
+};

@@ -35,3 +35,33 @@ export const affiliateVisual = asset(
   "Editorial photograph of a cheerful businesswoman in an orange blazer giving a double thumbs up against a warm solid orange studio background, floating glossy 3D purple user-network icons beside her, high detail, cinematic product photography",
   "portrait_4_3",
 );
+
+/** Testimonial author headshots, keyed by the id used in `testimonials.items`. */
+export const testimonialAvatars = {
+  zinMinKhant: asset(
+    "Studio headshot portrait of a smiling young Southeast Asian man with short black hair wearing a white shirt, warm orange circular backdrop, soft studio lighting, sharp focus, high detail",
+    "square",
+  ),
+  emily: asset(
+    "Studio headshot portrait of a smiling young woman with long dark hair wearing a mustard yellow sweater, warm orange circular backdrop, soft studio lighting, sharp focus, high detail",
+    "square",
+  ),
+  daniel: asset(
+    "Studio headshot portrait of a confident Black man with a short beard wearing a dark grey shirt, warm orange circular backdrop, soft studio lighting, sharp focus, high detail",
+    "square",
+  ),
+  ayesha: asset(
+    "Studio headshot portrait of a smiling South Asian woman wearing a hijab and a teal blouse, warm orange circular backdrop, soft studio lighting, sharp focus, high detail",
+    "square",
+  ),
+  marcus: asset(
+    "Studio headshot portrait of a smiling Asian man with wavy hair wearing a black t-shirt, warm orange circular backdrop, soft studio lighting, sharp focus, high detail",
+    "square",
+  ),
+};
+
+/** FAQ backdrop: dark, moody hero illustration sitting behind the accordion. */
+export const faqBackdrop = asset(
+  "Dark moody cinematic illustration of a masked hero in a black tactical suit standing with arms crossed, deep teal and crimson rim lighting, floating particles, near-black background, wide composition, high detail",
+  "landscape_16_9",
+);

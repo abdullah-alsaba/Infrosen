@@ -1,15 +1,9 @@
-"use client";
-
-import { useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
-import { Minus, Plus } from "lucide-react";
+import { Accordion } from "@/components/ui/Accordion";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Reveal } from "@/components/ui/Reveal";
 import { benefit } from "@/lib/content";
-import { EASE_OUT } from "@/lib/motion";
-import { cn } from "@/lib/cn";
 
 const CONTOURS = [
   "M-120 540 C 240 380 440 720 780 560 S 1240 340 1560 520",
@@ -38,8 +32,6 @@ function ContourLines() {
 }
 
 export function Benefit() {
-  const [openId, setOpenId] = useState(benefit.items[0].id);
-
   return (
     <section id="who-can-benefit" className="relative overflow-hidden py-20 md:py-section">
       <ContourLines />
@@ -76,66 +68,7 @@ export function Benefit() {
           </div>
 
           <Reveal delay={0.1}>
-            <div>
-              {benefit.items.map((item) => {
-                const open = item.id === openId;
-
-                return (
-                  <div
-                    key={item.id}
-                    className={cn(
-                      "overflow-hidden",
-                      open ? "rounded-2xl brand-gradient" : "border-b border-line-soft/60",
-                    )}
-                  >
-                    <button
-                      type="button"
-                      onClick={() => setOpenId(open ? null : item.id)}
-                      aria-expanded={open}
-                      className="flex w-full items-center justify-between gap-5 px-6 py-5 text-left sm:px-7"
-                    >
-                      <span
-                        className={cn(
-                          "text-lg font-bold leading-snug sm:text-xl",
-                          open ? "text-white" : "text-ink",
-                        )}
-                      >
-                        {item.title}
-                      </span>
-                      <span
-                        className={cn(
-                          "grid size-7 shrink-0 place-items-center rounded-md transition-colors",
-                          open ? "bg-white/25 text-white" : "brand-gradient text-white",
-                        )}
-                      >
-                        {open ? (
-                          <Minus className="size-4" aria-hidden="true" />
-                        ) : (
-                          <Plus className="size-4" aria-hidden="true" />
-                        )}
-                      </span>
-                    </button>
-
-                    <AnimatePresence initial={false}>
-                      {open ? (
-                        <motion.div
-                          key="content"
-                          initial={{ height: 0, opacity: 0 }}
-                          animate={{ height: "auto", opacity: 1 }}
-                          exit={{ height: 0, opacity: 0 }}
-                          transition={{ duration: 0.3, ease: EASE_OUT }}
-                          className="overflow-hidden"
-                        >
-                          <p className="px-6 pb-7 text-[15px] leading-7 text-white/90 sm:px-7">
-                            {item.body}
-                          </p>
-                        </motion.div>
-                      ) : null}
-                    </AnimatePresence>
-                  </div>
-                );
-              })}
-            </div>
+            <Accordion items={benefit.items} />
           </Reveal>
         </div>
       </Container>
