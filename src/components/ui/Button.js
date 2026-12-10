@@ -1,17 +1,33 @@
 import { ArrowUpRight } from "lucide-react";
 import { cn } from "@/lib/cn";
 
-const variants = {
+const BASE =
+  "inline-flex items-center justify-center gap-2 rounded-button font-semibold transition-[background-color,border-color,color,box-shadow,transform,filter] duration-200 active:scale-[0.98] disabled:pointer-events-none disabled:opacity-60";
+
+const VARIANTS = {
   primary:
-    "border border-orange bg-orange text-white shadow-glow hover:border-orange-soft hover:bg-orange-soft",
-  outline:
-    "border border-orange/80 bg-transparent text-orange hover:bg-orange/10",
-  dark: "border border-white/15 bg-canvas-raised text-ink hover:border-white/30",
-  ghost: "border border-transparent bg-transparent text-ink hover:text-orange",
+    "brand-gradient border border-orange/60 text-white shadow-glow hover:brightness-110",
+  secondary:
+    "border border-white/25 bg-white/5 text-ink backdrop-blur-sm hover:border-white/45 hover:bg-white/10",
+  accent:
+    "border border-line-strong bg-transparent text-orange hover:bg-orange/10 hover:border-orange",
+  ghost: "border border-transparent text-ink hover:text-orange",
 };
 
+const SIZES = {
+  sm: "h-10 px-4 text-sm",
+  md: "h-12 px-5 text-[15px]",
+  lg: "h-13 px-6 text-[15px]",
+  xl: "h-14 px-7 text-base",
+};
+
+/**
+ * Single button primitive for links and actions.
+ * Renders an <a> when `href` is given, otherwise a <button>.
+ */
 export function Button({
   variant = "primary",
+  size = "lg",
   href,
   arrow = false,
   icon = null,
@@ -20,11 +36,7 @@ export function Button({
   type = "button",
   ...props
 }) {
-  const classes = cn(
-    "inline-flex h-11 items-center justify-center gap-2 rounded-button px-5 text-[15px] font-semibold transition-[background-color,border-color,color,transform] duration-200 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange focus-visible:ring-offset-2 focus-visible:ring-offset-canvas",
-    variants[variant],
-    className,
-  );
+  const classes = cn(BASE, VARIANTS[variant], SIZES[size], className);
 
   const content = (
     <>

@@ -1,21 +1,65 @@
 @import "tailwindcss";
 
+/* ------------------------------------------------------------------
+   Design tokens
+   Single source of truth for colour, type, spacing and radii.
+   Values are pulled from the Inforisen Figma landing page.
+   ------------------------------------------------------------------ */
 :root {
-  --canvas: #050505;
-  --canvas-raised: #0a0a0a;
-  --ink: #f5f5f5;
+  color-scheme: dark;
+
+  /* canvas + text */
+  --canvas: #000000;
+  --canvas-raised: #0b0806;
+  --ink: #ffffff;
   --muted: #a3a3a3;
+
+  /* brand */
   --orange: #ff7423;
-  --orange-deep: #e85d12;
-  --orange-soft: #fd8e47;
-  --panel: #f16b2e;
-  --surface: #1c1817;
-  --surface-2: #231f20;
-  --line: #8a5a38;
-  --line-soft: rgb(255 140 70 / 0.35);
+  --orange-deep: #e8551a;
+  --orange-soft: #ff9a55;
+
+  /* chrome */
+  --surface: #14100e;
+  --surface-2: #1b1512;
+  --line: #7a4a28;
+  --line-soft: rgb(255 116 35 / 0.28);
+  --line-strong: rgb(255 116 35 / 0.48);
   --glow: 0 10px 32px rgb(255 116 35 / 0.4);
+  --nav-bg: rgb(0 0 0 / 0.72);
+
+  /* decorative surfaces */
+  --card-from: #17110f;
+  --card-to: #0d0908;
+  --card-glow: rgb(255 116 35 / 0.2);
+  --card-border: rgb(255 116 35 / 0.22);
+  --dot: rgb(255 255 255 / 0.16);
+
+  /* layout */
   --section: 6.5rem;
-  --container: 75rem;
+  --container: 81rem;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --canvas: #faf7f5;
+  --canvas-raised: #ffffff;
+  --ink: #17110d;
+  --muted: #605750;
+
+  --surface: #ffffff;
+  --surface-2: #fff5ee;
+  --line: #e0bda3;
+  --line-soft: rgb(232 85 26 / 0.22);
+  --line-strong: rgb(232 85 26 / 0.42);
+  --nav-bg: rgb(250 247 245 / 0.8);
+
+  --card-from: #ffffff;
+  --card-to: #fff5ee;
+  --card-glow: rgb(255 116 35 / 0.13);
+  --card-border: rgb(232 85 26 / 0.22);
+  --dot: rgb(23 17 13 / 0.16);
 }
 
 @theme inline {
@@ -26,24 +70,25 @@
   --color-orange: var(--orange);
   --color-orange-deep: var(--orange-deep);
   --color-orange-soft: var(--orange-soft);
-  --color-panel: var(--panel);
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);
   --color-line: var(--line);
   --color-line-soft: var(--line-soft);
+  --color-line-strong: var(--line-strong);
   --color-background: var(--canvas);
   --color-foreground: var(--ink);
 
-  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
 
-  --text-display: 3.5rem;
-  --text-display--line-height: 1.12;
-  --text-display--letter-spacing: -0.03em;
+  --text-display: 3.25rem;
+  --text-display--line-height: 1.14;
+  --text-display--letter-spacing: -0.02em;
   --text-section: 2.5rem;
   --text-section--line-height: 1.2;
-  --text-section--letter-spacing: -0.02em;
+  --text-section--letter-spacing: -0.01em;
 
   --radius-card: 1.25rem;
+  --radius-panel: 1.75rem;
   --radius-button: 999px;
 
   --shadow-glow: var(--glow);
@@ -52,17 +97,58 @@
   --container-page: var(--container);
 }
 
-html {
-  scroll-behavior: smooth;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--canvas);
+  }
+
+  body {
+    background-color: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-sans);
+  }
+
+  ::selection {
+    background: var(--orange);
+    color: #1a0d05;
+  }
+
+  :where(a, button, [role="button"], input, select, textarea, summary):focus-visible {
+    outline: 2px solid var(--orange);
+    outline-offset: 2px;
+  }
 }
 
-body {
-  background: var(--canvas);
-  color: var(--ink);
-  font-family: var(--font-sans);
-}
+@layer components {
+  /* Dark card with the orange bloom that runs along the bottom edge. */
+  .surface-card {
+    border: 1px solid var(--card-border);
+    background-image:
+      radial-gradient(140% 130% at 50% 135%, var(--card-glow) 0%, transparent 58%),
+      linear-gradient(180deg, var(--card-from) 0%, var(--card-to) 100%);
+  }
 
-::selection {
-  background: var(--orange);
-  color: #1a0d05;
+  /* Filled brand button / active platform chip. */
+  .brand-gradient {
+    background-image: linear-gradient(180deg, #ff9a4d 0%, #f4590f 100%);
+  }
+
+  /* Orange gradient type used for highlighted words in headings. */
+  .brand-text {
+    background-image: linear-gradient(92deg, #ff9a4d 0%, #f4580e 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+
+  /* Dotted "world map" texture used behind the hero visual. */
+  .dot-field {
+    background-image: radial-gradient(var(--dot) 1px, transparent 1px);
+    background-size: 13px 13px;
+  }
+
+  .glow-orange {
+    box-shadow: var(--glow);
+  }
 }
