@@ -30,6 +30,7 @@
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);
   --color-line: var(--line);
+  --color-line-soft: var(--line-soft);
   --color-background: var(--canvas);
   --color-foreground: var(--ink);
 
@@ -48,7 +49,7 @@
   --shadow-glow: var(--glow);
 
   --spacing-section: var(--section);
-  --spacing-container: var(--container);
+  --container-page: var(--container);
 }
 
 html {
