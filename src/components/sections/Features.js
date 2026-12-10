@@ -1,27 +1,19 @@
 "use client";
 
 import { useRef } from "react";
-import { ChevronLeft, ChevronRight, ScrollText, Timer } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Reveal } from "@/components/ui/Reveal";
 import { features } from "@/lib/content";
+import { featureIcons } from "@/lib/images";
 
 function FeatureIcon({ kind }) {
-  if (kind === "api") {
-    return (
-      <span className="grid size-10 place-items-center rounded-full bg-[#3b82f6] text-[0.65rem] font-extrabold tracking-wide text-white">
-        API
-      </span>
-    );
-  }
+  const src = featureIcons[kind];
+  if (!src) return null;
 
-  if (kind === "mass") {
-    return <ScrollText className="size-8 text-ink" strokeWidth={1.6} aria-hidden="true" />;
-  }
-
-  return <Timer className="size-8 text-orange" strokeWidth={1.8} aria-hidden="true" />;
+  return <img src={src} alt="" aria-hidden="true" className="size-10 object-contain" />;
 }
 
 export function Features() {

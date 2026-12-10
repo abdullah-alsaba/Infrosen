@@ -1,18 +1,9 @@
-import { CircleDollarSign, Clock, Flame, Globe, HandCoins, Smartphone } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Reveal } from "@/components/ui/Reveal";
 import { advantages } from "@/lib/content";
-
-const ADVANTAGE_ICONS = {
-  coins: CircleDollarSign,
-  card: Smartphone,
-  flame: Flame,
-  clock: Clock,
-  refund: HandCoins,
-  globe: Globe,
-};
+import { advantageIcons } from "@/lib/images";
 
 export function Advantages() {
   return (
@@ -36,13 +27,15 @@ export function Advantages() {
 
         <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {advantages.items.map((item, index) => {
-            const Icon = ADVANTAGE_ICONS[item.icon] ?? Globe;
+            const icon = advantageIcons[item.icon];
 
             return (
               <Reveal key={item.id} delay={(index % 3) * 0.08} className="h-full">
                 <article className="surface-card flex h-full flex-col rounded-card p-8">
                   <span className="grid size-16 place-items-center rounded-2xl border border-line-soft bg-surface-2/50">
-                    <Icon className="size-8 text-orange" strokeWidth={1.6} aria-hidden="true" />
+                    {icon ? (
+                      <img src={icon} alt="" aria-hidden="true" className="size-10 object-contain" />
+                    ) : null}
                   </span>
                   <h3 className="mt-7 text-xl font-bold leading-snug text-orange">{item.title}</h3>
                   <p className="mt-4 text-[15px] leading-7 text-muted">{item.body}</p>

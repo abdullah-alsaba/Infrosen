@@ -1,10 +1,10 @@
-import { FaBitcoin } from "react-icons/fa6";
 import { Lock } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Reveal } from "@/components/ui/Reveal";
 import { story } from "@/lib/content";
+import { storyBitcoin } from "@/lib/images";
 
 /** Decorative hand-drawn swirl arrow, mirrors the sketch arrows in the Figma frame. */
 function SwirlArrow({ className }) {
@@ -96,7 +96,7 @@ export function Story() {
               />
 
               <span className="absolute inset-[38%] grid place-items-center rounded-full bg-orange shadow-[0_0_60px_rgb(255_116_35/0.55)]">
-                <FaBitcoin className="size-[52%] text-white" />
+                <img src={storyBitcoin} alt="" aria-hidden="true" className="size-[52%] object-contain" />
               </span>
 
               <SwirlArrow className="absolute -top-2 right-4 size-16 text-orange/70" />

@@ -2,48 +2,16 @@ import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Reveal } from "@/components/ui/Reveal";
 import { countries } from "@/lib/content";
+import { countryFlags } from "@/lib/images";
 import { cn } from "@/lib/cn";
 
 function Flag({ code }) {
-  const flags = {
-    usa: (
-      <>
-        <rect width="32" height="20" fill="#ffffff" />
-        {[0, 2, 4, 6, 8, 10, 12].map((stripe) => (
-          <rect key={stripe} y={(stripe * 20) / 13} width="32" height={20 / 13} fill="#b22234" />
-        ))}
-        <rect width="13" height={(20 * 7) / 13} fill="#3c3b6e" />
-      </>
-    ),
-    india: (
-      <>
-        <rect width="32" height="20" fill="#ffffff" />
-        <rect width="32" height="6.67" fill="#ff9933" />
-        <rect y="13.33" width="32" height="6.67" fill="#138808" />
-        <circle cx="16" cy="10" r="2.8" fill="none" stroke="#000080" strokeWidth="0.7" />
-        <circle cx="16" cy="10" r="0.7" fill="#000080" />
-      </>
-    ),
-    bangladesh: (
-      <>
-        <rect width="32" height="20" fill="#006a4e" />
-        <circle cx="13.5" cy="10" r="6" fill="#f42a41" />
-      </>
-    ),
-    uk: (
-      <>
-        <rect width="32" height="20" fill="#ffffff" />
-        <rect x="12.5" width="7" height="20" fill="#ce1124" />
-        <rect y="6.5" width="32" height="7" fill="#ce1124" />
-      </>
-    ),
-  };
+  const src = countryFlags[code];
+  if (!src) return null;
 
   return (
     <span className="overflow-hidden rounded-md ring-1 ring-white/20">
-      <svg viewBox="0 0 32 20" className="block h-8 w-12" role="img" aria-label={code}>
-        {flags[code]}
-      </svg>
+      <img src={src} alt="" aria-hidden="true" className="block h-8 w-12 object-cover" />
     </span>
   );
 }

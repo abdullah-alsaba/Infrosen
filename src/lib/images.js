@@ -1,83 +1,85 @@
 /**
- * Visual assets.
+ * Visual assets — the real Figma exports from `public/`.
  *
- * These are generated stand-ins so the layout can be built and reviewed at the
- * right aspect ratios. Swap each export for the real Figma export once the
- * source assets are provided — every consumer reads from this module.
+ * Every consumer reads from this module, so swapping artwork stays a
+ * single-file change. Paths are absolute so they resolve from the site root.
  */
 
-const ENDPOINT = "/api/ide/v1/text_to_image";
+/* Hero — the operator standing behind the Inforisen panel. */
+export const heroVisual = "/428_character.svg";
 
-function asset(prompt, size) {
-  return `${ENDPOINT}?prompt=${encodeURIComponent(prompt)}&image_size=${size}`;
-}
+/* Services showcase visuals. */
+export const facebookServiceVisual =
+  "/freepik_i-want-this-character-happily-hold-a-laptop_0001_1.png";
+export const platformServiceVisual = "/3d-target-with-arrow-precision-success-icon_1.png";
 
-/** Hero: confident operator in an orange blazer against a dark data backdrop. */
-export const heroVisual = asset(
-  "Editorial photograph of a confident smiling businesswoman in a bright orange blazer giving a double thumbs up, standing beside a floating analytics dashboard with orange bar charts, dark charcoal background with a glowing orange dotted world map, dramatic rim lighting, sharp focus, high detail, cinematic",
-  "portrait_4_3",
-);
+/* Affiliate panel. */
+export const affiliateVisual = "/Character_2.png";
 
-/** Services showcase: the Facebook panel hero image. */
-export const facebookServiceVisual = asset(
-  "Editorial photograph of a smiling woman in an orange blazer holding a laptop, standing beside a large glossy blue Facebook logo disc, surrounded by orange 3D target and rocket illustrations, dark charcoal background, warm orange rim light, high detail, cinematic product photography",
-  "landscape_4_3",
-);
-
-/** Services showcase: generic panel visual reused for the remaining platforms. */
-export const platformServiceVisual = asset(
-  "Bold 3D render of an orange and white rocket launching past a large orange archery target with an arrow in the bullseye, glossy orange geometric shapes, dark charcoal background with soft orange glow, isometric composition, studio lighting, high detail",
-  "landscape_4_3",
-);
-
-/** Affiliate panel: operator on an orange backdrop with floating network icons. */
-export const affiliateVisual = asset(
-  "Editorial photograph of a cheerful businesswoman in an orange blazer giving a double thumbs up against a warm solid orange studio background, floating glossy 3D purple user-network icons beside her, high detail, cinematic product photography",
-  "portrait_4_3",
-);
-
-/** Testimonial author headshots, keyed by the id used in `testimonials.items`. */
-export const testimonialAvatars = {
-  zinMinKhant: asset(
-    "Studio headshot portrait of a smiling young Southeast Asian man with short black hair wearing a white shirt, warm orange circular backdrop, soft studio lighting, sharp focus, high detail",
-    "square",
-  ),
-  emily: asset(
-    "Studio headshot portrait of a smiling young woman with long dark hair wearing a mustard yellow sweater, warm orange circular backdrop, soft studio lighting, sharp focus, high detail",
-    "square",
-  ),
-  daniel: asset(
-    "Studio headshot portrait of a confident Black man with a short beard wearing a dark grey shirt, warm orange circular backdrop, soft studio lighting, sharp focus, high detail",
-    "square",
-  ),
-  ayesha: asset(
-    "Studio headshot portrait of a smiling South Asian woman wearing a hijab and a teal blouse, warm orange circular backdrop, soft studio lighting, sharp focus, high detail",
-    "square",
-  ),
-  marcus: asset(
-    "Studio headshot portrait of a smiling Asian man with wavy hair wearing a black t-shirt, warm orange circular backdrop, soft studio lighting, sharp focus, high detail",
-    "square",
-  ),
+/* Feature card 3D icons, keyed by `features.items[].icon`. */
+export const featureIcons = {
+  api: "/27_api_integration_smm_panel.svg",
+  mass: "/36_massorder_smm_panel.svg",
+  drip: "/45_3d_refresh_clock_icon_ecommerce_update_concept_1.svg",
 };
 
-/** FAQ backdrop: dark, moody hero illustration sitting behind the accordion. */
-export const faqBackdrop = asset(
-  "Dark moody cinematic illustration of a masked hero in a black tactical suit standing with arms crossed, deep teal and crimson rim lighting, floating particles, near-black background, wide composition, high detail",
-  "landscape_16_9",
-);
+/* Advantage card 3D icons, keyed by `advantages.items[].icon`. */
+export const advantageIcons = {
+  coins: "/268_cost_effective_smm_services.svg",
+  card: "/276_ten_methods_payment_system.svg",
+  flame: "/284_order_start_in_1_minute.svg",
+  clock: "/294_avg_response_under_5_minutes.svg",
+  refund: "/302_refund_opportunity.svg",
+  globe: "/310_country_specific_services.svg",
+};
 
-/** Blog card artwork, keyed by the id used in `blog.items`. */
+/* Testimonial author headshots, keyed by `testimonials.items[].avatar`. */
+export const testimonialAvatars = {
+  zinMinKhant: "/88_image.svg",
+  emily: "/64_image.svg",
+  daniel: "/112_image.svg",
+  ayesha: "/64_image.svg",
+  marcus: "/88_image.svg",
+};
+
+/* FAQ backdrop illustration. */
+export const faqBackdrop = "/46_faq.svg";
+
+/* Blog card artwork, keyed by `blog.items[].visual`. */
 export const blogVisuals = {
-  brain: asset(
-    "3D render of a glossy purple human brain floating on a soft violet and lilac gradient background, minimal studio lighting, pastel colour grade, high detail",
-    "landscape_4_3",
-  ),
-  cubes: asset(
-    "3D render of three glossy pastel pink and mauve geometric cubes arranged in a row on a soft lavender gradient background, minimal studio lighting, high detail",
-    "landscape_4_3",
-  ),
-  eth: asset(
-    "3D render of a glossy iridescent Ethereum crystal logo floating above a dark purple and blue gradient horizon, neon glow, minimal studio lighting, high detail",
-    "landscape_4_3",
-  ),
+  brain: "/41_card.svg",
+  cubes: "/33_photo.svg",
+  eth: "/42_img.svg",
+};
+
+/* Country flags, keyed by `countries.items[].id`. */
+export const countryFlags = {
+  usa: "/27_usa_1.svg",
+  india: "/28_india_1.svg",
+  bangladesh: "/29_bd_flag_2.svg",
+  uk: "/30_england_1.svg",
+};
+
+/* Review platform wordmarks, keyed by `whyChooseUs.cards[].platform`. */
+export const reviewWordmarks = {
+  google: "/474_google_1_1_1.svg",
+  facebook: "/533_facebook_5_1.svg",
+};
+
+/* Story section centre glyph. */
+export const storyBitcoin = "/96_bxl_bitcoin_logo.svg";
+
+/* Payment + gateway brand marks, keyed by method id. */
+export const paymentLogos = {
+  visa: "/73_visa.svg",
+  mastercard: "/144_mastercard_modern_design__1.svg",
+  amex: "/69_american_express.svg",
+  unionpay: "/32_unionpay_1.svg",
+  bkash: "/82_bkash.svg",
+  nagad: "/96_nagad.svg",
+  upay: "/79_upay.svg",
+  citytouch: "/116_city_touch.svg",
+  nexus: "/43_nexus_pay.svg",
+  rocket: "/182_vecteezy_rocket_color_logo_mobile_banking_icon_68706013_1.svg",
+  eps: "/129_eps.svg",
 };

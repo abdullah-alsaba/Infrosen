@@ -73,10 +73,8 @@ export function Affiliate() {
             <div className="relative overflow-hidden rounded-panel bg-gradient-to-br from-orange-soft via-orange to-orange-deep">
               <img
                 src={affiliateVisual}
-                alt="Inforisen affiliate smiling beside floating network icons"
-                width={768}
-                height={1024}
-                className="h-full w-full object-cover"
+                alt="Inforisen affiliate programme"
+                className="mx-auto h-auto w-full object-contain"
               />
             </div>
 

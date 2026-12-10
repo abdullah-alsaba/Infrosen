@@ -1,48 +1,22 @@
 import { Star } from "lucide-react";
-import { FaFacebook } from "react-icons/fa6";
 import { SiTrustpilot } from "react-icons/si";
 import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { Reveal } from "@/components/ui/Reveal";
 import { whyChooseUs } from "@/lib/content";
-
-const GOOGLE_LETTERS = [
-  ["G", "#4285F4"],
-  ["o", "#EA4335"],
-  ["o", "#FBBC05"],
-  ["g", "#4285F4"],
-  ["l", "#34A853"],
-  ["e", "#EA4335"],
-];
+import { reviewWordmarks } from "@/lib/images";
 
 function ReviewWordmark({ platform }) {
-  if (platform === "google") {
-    return (
-      <span aria-hidden="true" className="text-3xl font-bold tracking-tight sm:text-4xl">
-        {GOOGLE_LETTERS.map(([letter, color], index) => (
-          <span key={index} style={{ color }}>
-            {letter}
-          </span>
-        ))}
-      </span>
-    );
-  }
+  const src = reviewWordmarks[platform];
 
-  if (platform === "trustpilot") {
-    return (
-      <span aria-hidden="true" className="flex items-center gap-2">
-        <SiTrustpilot className="size-7 sm:size-8" style={{ color: "#00b67a" }} />
-        <span className="text-2xl font-bold text-ink sm:text-3xl">Trustpilot</span>
-      </span>
-    );
+  if (src) {
+    return <img src={src} alt="" aria-hidden="true" className="h-9 w-auto object-contain sm:h-11" />;
   }
 
   return (
     <span aria-hidden="true" className="flex items-center gap-2">
-      <FaFacebook className="size-7 sm:size-8" style={{ color: "#1877F2" }} />
-      <span className="text-2xl font-bold sm:text-3xl" style={{ color: "#1877F2" }}>
-        facebook
-      </span>
+      <SiTrustpilot className="size-7 sm:size-8" style={{ color: "#00b67a" }} />
+      <span className="text-2xl font-bold text-ink sm:text-3xl">Trustpilot</span>
     </span>
   );
 }

@@ -68,13 +68,11 @@ export function Hero() {
               aria-hidden="true"
               className="absolute -inset-8 rounded-full bg-[radial-gradient(circle_at_60%_45%,rgb(255_116_35/0.35),transparent_65%)] blur-2xl"
             />
-            <div className="relative overflow-hidden rounded-panel border border-line-soft">
+            <div className="relative overflow-hidden rounded-panel border border-line-soft bg-[radial-gradient(120%_90%_at_50%_0%,rgb(255_116_35/0.22),transparent_68%)]">
               <img
                 src={heroVisual}
-                alt="Social media growth specialist reviewing an Inforisen panel analytics dashboard"
-                width={1024}
-                height={768}
-                className="h-full w-full object-cover"
+                alt="Social media growth specialist standing behind the Inforisen panel"
+                className="mx-auto h-auto w-full max-w-md object-contain"
               />
             </div>
             <div className="absolute inset-x-4 bottom-4 rounded-2xl border border-white/10 bg-black/55 p-4 backdrop-blur-md sm:inset-x-6 sm:bottom-6">
