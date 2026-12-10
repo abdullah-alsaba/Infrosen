@@ -1,8 +1,11 @@
 import { Navbar } from "@/components/layout/Navbar";
 import { Achievements } from "@/components/sections/Achievements";
+import { Features } from "@/components/sections/Features";
 import { Hero } from "@/components/sections/Hero";
+import { Payments } from "@/components/sections/Payments";
 import { Services } from "@/components/sections/Services";
 import { Steps } from "@/components/sections/Steps";
+import { Story } from "@/components/sections/Story";
 
 export default function Home() {
   return (
@@ -13,6 +16,9 @@ export default function Home() {
         <Achievements />
         <Services />
         <Steps />
+        <Story />
+        <Features />
+        <Payments />
       </main>
     </>
   );

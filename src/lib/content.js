@@ -142,7 +142,84 @@ export const steps = {
       numeral: "II",
       title: "Add Funds",
       body: "Deposit from as little as $1 using 10+ payment methods. Balance updates instantly.",
-      cta: { label: "Check Payment Methods", href: "#add-funds", variant: "accent" },
+      cta: { label: "Check Payment Methods", href: "#payments", variant: "accent" },
     },
+    {
+      id: "browse-services",
+      numeral: "III",
+      title: "Browse Our Services",
+      body: "4,562+ services across 12 platforms — find the right service for your campaign.",
+      cta: { label: "Check Our Service", href: "#services", variant: "accent" },
+    },
+    {
+      id: "place-order",
+      numeral: "IV",
+      title: "Place Your Order",
+      body: "Pick your platform, paste your link, and set your quantity. Done in under 60 seconds.",
+      cta: { label: "Sign Up Now", href: "#sign-up", variant: "accent" },
+    },
+    {
+      id: "get-result",
+      numeral: "V",
+      title: "Get Result",
+      body: "Small orders start within 1 minute. Track live delivery status directly from your dashboard.",
+      cta: { label: "Sign Up Now", href: "#sign-up", variant: "accent" },
+    },
+  ],
+};
+
+export const story = {
+  eyebrow: "SMM Panel Services Provider",
+  title: ["The Story Behind ", "Inforisen"],
+  paragraphs: [
+    "Inforisen started in 2020 after our founder experienced overpriced panels, frequent scams, slow delivery, and poor refunds firsthand. So we built what the market was missing.",
+    "Today, a team of 10 runs the platform 24/7, delivering 2.4M+ orders across 20+ countries, including the USA, UK, India, Thailand, Philippines, and Nigeria. We never ask for your password or bank details. Our Trade License is publicly listed, and every transaction runs through verified payment gateways.",
+    "We exist because resellers, creators, and businesses deserve a panel they can actually trust.",
+  ],
+  cta: { label: "Sign Up for Free", href: "#sign-up", icon: "lock" },
+};
+
+export const features = {
+  eyebrow: "Key Features",
+  title: ["Key Features of ", "Our SMM Panel"],
+  body: "From API integration to drip-feed control, every feature in our SMM panel is built to give resellers, creators, and agencies full control over how their orders run.",
+  items: [
+    {
+      id: "api-integration",
+      icon: "api",
+      title: "API Integration",
+      body: "Our SMM panel API runs on REST with JSON response, free for all accounts, no separate signup needed. Resellers and developers can place orders, check live order status, pull the full service list, manage refills, cancel orders, and check account balance, all programmatically. Connect once and automate everything from a single integration.",
+    },
+    {
+      id: "mass-order",
+      icon: "mass",
+      title: "Mass Order",
+      body: "Stop placing orders one by one. With mass ordering, you submit everything in a single go, multiple links, multiple platforms, and no volume limit. Every mass order runs at wholesale pricing, so the bigger your campaign, the more you save.",
+    },
+    {
+      id: "drip-feed",
+      icon: "drip",
+      title: "Drip Feed System",
+      body: "Our panel automatically detects order size and delivers gradually, with no manual setup needed. Larger orders trigger drip feed by default, spreading delivery over time so growth looks natural and avoids sudden spikes that could flag your account. Available across most services on the panel.",
+    },
+  ],
+};
+
+export const payments = {
+  eyebrow: "Payment Methods",
+  title: ["10+ Payment Methods ", "Available"],
+  subtitle: "For International User and Local Users",
+  body: "Visa, Mastercard, American Express, UnionPay, bKash, Nagad, Rocket, Upay, OK Wallet, Tap, Islamic Wallet, CellFin, MTB, CityTouch, Dmoney, MCash, DBL Nexus, and MeghnaPlay — all accepted. Every transaction is verified through Pay Station and EPS gateways.",
+  cta: { label: "Create An Account", href: "#sign-up" },
+  methods: [
+    { id: "amex", label: "American Express", kind: "icon" },
+    { id: "mastercard", label: "Mastercard", kind: "icon" },
+    { id: "visa", label: "Visa", kind: "icon" },
+    { id: "unionpay", label: "UnionPay", kind: "text", tone: "#e21836" },
+    { id: "bkash", label: "bKash", kind: "text", tone: "#e2136e" },
+    { id: "nagad", label: "Nagad", kind: "text", tone: "#e2231a" },
+    { id: "upay", label: "Upay", kind: "text", tone: "#0f5fb0" },
+    { id: "rocket", label: "Rocket", kind: "text", tone: "#8c3494" },
+    { id: "tap", label: "Tap", kind: "text", tone: "#0f9d58" },
   ],
 };

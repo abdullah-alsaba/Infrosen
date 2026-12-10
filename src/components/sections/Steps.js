@@ -12,6 +12,10 @@ export function Steps() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 top-0 h-72 bg-[radial-gradient(50%_100%_at_50%_0%,rgb(255_116_35/0.12),transparent_72%)]"
       />
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div className="dot-field absolute left-1/2 top-1/2 h-[46rem] w-[46rem] -translate-x-1/2 -translate-y-1/2 rounded-full opacity-25 [mask-image:radial-gradient(circle,black_25%,transparent_68%)]" />
+        <div className="absolute left-1/2 top-1/2 h-[40rem] w-[40rem] -translate-x-1/2 -translate-y-1/2 rounded-full border border-line-soft/40 [transform:translate(-50%,-50%)_scaleY(0.42)]" />
+      </div>
 
       <Container className="relative">
         <Reveal className="mx-auto max-w-3xl text-center">
@@ -27,7 +31,7 @@ export function Steps() {
           {steps.items.map((item, index) => (
             <Reveal key={item.id} delay={index * 0.08} className="h-full">
               <article className="surface-card relative flex h-full flex-col rounded-card px-8 py-9 sm:px-10">
-                <span className="absolute left-0 top-10 grid size-7 -translate-x-1/2 place-items-center rounded-md border border-line-strong bg-canvas text-xs font-bold text-orange">
+                <span className="absolute left-0 top-10 grid size-7 -translate-x-1/2 place-items-center rounded-md brand-gradient text-xs font-bold text-white shadow-glow">
                   {item.numeral}
                 </span>
                 <h3 className="text-2xl font-bold text-ink">{item.title}</h3>
